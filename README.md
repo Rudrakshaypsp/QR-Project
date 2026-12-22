@@ -1,2 +1,0 @@
-# QR-Project
-QR Project
